@@ -1,0 +1,28 @@
+{
+  "name": "disc-finder-cli",
+  "version": "1.0.0",
+  "description": "CLI tool to find lost discs across multiple disc golf sites",
+  "main": "cli.js",
+  "bin": {
+    "disc-finder": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "search": "node cli.js search",
+    "list": "node cli.js list"
+  },
+  "dependencies": {
+    "chalk": "^5.6.0",
+    "commander": "^11.1.0",
+    "node-fetch": "^3.3.2"
+  },
+  "type": "module",
+  "keywords": [
+    "disc golf",
+    "lost discs",
+    "cli",
+    "finder"
+  ],
+  "author": "",
+  "license": "MIT"
+}
